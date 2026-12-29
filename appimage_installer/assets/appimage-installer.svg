@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="42" y1="22" x2="216" y2="238" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="0.55" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="120" y1="44" x2="140" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="110" y1="120" x2="150" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4338CA"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <filter id="shadow" x="34" y="28" width="188" height="216" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#1E1B4B" flood-opacity="0.30"/>
+    </filter>
+  </defs>
+
+  <rect x="10" y="10" width="236" height="236" rx="58" fill="url(#bg)"/>
+  <circle cx="62" cy="48" r="86" fill="#FFFFFF" opacity="0.08"/>
+  <circle cx="220" cy="214" r="72" fill="#172554" opacity="0.14"/>
+
+  <g filter="url(#shadow)">
+    <rect x="58" y="42" width="140" height="172" rx="30" fill="url(#tile)"/>
+  </g>
+
+  <circle cx="86" cy="70" r="5.5" fill="#FB7185"/>
+  <circle cx="105" cy="70" r="5.5" fill="#FBBF24"/>
+  <circle cx="124" cy="70" r="5.5" fill="#34D399"/>
+  <rect x="86" y="88" width="76" height="9" rx="4.5" fill="#C7D2FE"/>
+  <rect x="86" y="105" width="48" height="8" rx="4" fill="#E0E7FF"/>
+
+  <path d="M128 124V179" stroke="#4338CA" stroke-width="15" stroke-linecap="round"/>
+  <path d="M103 157L128 183L153 157" fill="none" stroke="#4338CA" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="86" y="190" width="84" height="10" rx="5" fill="#94A3B8" opacity="0.45"/>
+</svg>

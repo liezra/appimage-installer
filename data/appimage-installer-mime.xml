@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/vnd.appimage">
+    <comment>AppImage application bundle</comment>
+    <comment xml:lang="zh_CN">AppImage 应用包</comment>
+    <glob pattern="*.AppImage" case-sensitive="true"/>
+    <glob pattern="*.appimage" case-sensitive="true"/>
+  </mime-type>
+</mime-info>

@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=AppImage 安装器
+Name[en]=AppImage Installer
+Comment=安装 AppImage、设置执行权限并创建桌面启动图标
+Comment[en]=Install AppImage files, make them executable and create desktop launchers
+Exec=@EXEC@ %F
+Icon=@ICON@
+Terminal=false
+Categories=Utility;
+MimeType=application/vnd.appimage;
+StartupNotify=true
